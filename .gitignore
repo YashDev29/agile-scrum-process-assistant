@@ -1,0 +1,10 @@
+.venv/
+.env
+__pycache__/
+*.py[cod]
+vectorstore/
+*.faiss
+*.pkl
+logs/
+*.log
+.pytest_cache/
